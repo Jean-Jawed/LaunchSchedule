@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule - Launch Schedule</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Progress Bar -->
+    <div id="progress-bar"></div>
+
+    <!-- Navigation -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-container">
+                <img src="assets/logo.png" alt="Launch Schedule Logo" class="logo">
+            </div>
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link">HOME</a>
+                <a href="schedule.html" class="nav-link active">SCHEDULE</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Filters Section -->
+    <section class="filters-section">
+        <div class="filters-container">
+            <div class="filter-group">
+                <label for="country-filter" class="filter-label">FILTER BY COUNTRY</label>
+                <select id="country-filter" class="filter-select">
+                    <option value="">All Countries</option>
+                    <option value="USA">🇺🇸 United States</option>
+                    <option value="RUS">🇷🇺 Russia</option>
+                    <option value="CHN">🇨🇳 China</option>
+                    <option value="IND">🇮🇳 India</option>
+                    <option value="JPN">🇯🇵 Japan</option>
+                    <option value="FRA">🇪🇺 Europe (ESA)</option>
+                    <option value="NZL">🇳🇿 New Zealand</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="date-start" class="filter-label">DATE START</label>
+                <input type="date" id="date-start" class="filter-input">
+            </div>
+
+            <div class="filter-group">
+                <label for="date-end" class="filter-label">DATE END</label>
+                <input type="date" id="date-end" class="filter-input">
+            </div>
+
+            <button id="reset-filters" class="reset-button">RESET FILTERS</button>
+        </div>
+    </section>
+
+    <!-- Loading State -->
+    <div id="loading" class="loading-state">
+        <div class="loading-spinner"></div>
+        <p>LOADING LAUNCHES...</p>
+    </div>
+
+    <!-- Launches Grid -->
+    <section class="launches-section">
+        <div class="launches-container">
+            <div id="launches-grid" class="launches-grid">
+                <!-- Cards will be inserted here by JavaScript -->
+            </div>
+            <div id="no-results" class="no-results" style="display: none;">
+                <h2>NO LAUNCHES FOUND</h2>
+                <p>Try adjusting your filters</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <p>By Jawed, 2025. Visit his website <a href="https://javed.fr" target="_blank" rel="noopener noreferrer">here</a></p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/countdown.js"></script>
+</body>
+</html>
